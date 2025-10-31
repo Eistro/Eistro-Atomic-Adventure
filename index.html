@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atomic Adventure</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 1rem; background:#f7f7f7; color:#111; }
+    #log { white-space: pre-wrap; background:#fff; border:1px solid #ddd; padding:1rem; height:60vh; overflow:auto; }
+    #controls { margin-top:0.5rem; display:flex; gap:0.5rem; align-items:center; }
+    input[type="text"] { flex:1; padding:0.5rem; font-size:1rem; }
+    button { padding:0.5rem 0.8rem; font-size:1rem; }
+  </style>
+</head>
+<body>
+  <h1>Atomic Adventure (Browser Demo)</h1>
+  <div id="log"></div>
+  <div id="controls">
+    <input id="input" type="text" placeholder="Type your answer here and press Enter or Submit" />
+    <button id="submit">Submit</button>
+    <button id="restart">Restart</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
